@@ -1,0 +1,204 @@
+<title>Verdant plant care</title>
+<meta name="claude:search" content="A landing page for Verdant, a made-up plant-care app that reminds you when to water, feed and repot your houseplants. Bright leaf-green bands, a phone mock-up of the app beside an illustrated potted monstera, features, how it works, pricing and a download section. A sample app marketing site or product landing page for a portfolio.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a cheerful app launch page
+   IDEA a plant shop's seed packet: flat leaf greens, a terracotta pot, big friendly lettering
+   PICTURE the app on a phone in front of a large illustrated monstera in a pot
+   COLOUR white ground, leaf green #1c8f4e fields, lime #c6f26b accent, terracotta #e06a3b
+   TYPE Gabarito 800 + Inter
+   LAYOUT laptop: green hero with title left, phone and plant right; phone: title, picture, buttons */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1a12);--ink:light-dark(#0f2418,#eaf5ec);--soft:light-dark(#4a6152,#a9c2b0);--green:#1c8f4e;--deep:light-dark(#0f5c31,#0a3a1f);--lime:#c6f26b;--clay:#e06a3b;--card:light-dark(#f1f8f2,#13261a);--line:light-dark(#d6e7da,#244232)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.logo{font-family:Gabarito,Inter,sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--deep);color:#fff;padding-block:14px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--deep);z-index:6}
+nav .wrap{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.logo{font-size:24px;font-weight:800;display:flex;align-items:center;gap:8px;text-decoration:none}
+nav .links{display:flex;gap:20px;margin-left:auto;font-weight:500;font-size:15px}
+nav .links a{text-decoration:none;opacity:.85}
+nav .links a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:14px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:16px}
+.btn.lime{background:var(--lime);color:#0f2418}
+.btn.lime:hover{background:#d6fa8a}
+.btn.ghost{color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.5)}
+.btn.ghost:hover{box-shadow:inset 0 0 0 2px #fff}
+.hero{background:var(--green);color:#fff;padding-top:clamp(40px,6vw,80px);padding-bottom:0}
+.hero .wrap{display:grid;gap:32px;grid-template-columns:minmax(0,1fr)}
+.hero h1{font-size:clamp(44px,7vw,80px);font-weight:800}
+.hero p.lead{font-size:clamp(17px,1.6vw,20px);max-width:32em;margin:20px 0 28px;color:#e5f7e9}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.stats{display:flex;gap:32px;flex-wrap:wrap;margin-top:36px;padding-bottom:40px}
+.stats b{display:block;font:800 30px Gabarito,sans-serif}
+.stats span{font-size:14px;color:#d2f0d9}
+.art{position:relative;min-height:440px}
+.art svg.scene{position:absolute;inset:0;width:100%;height:100%}
+.phone{position:absolute;left:50%;bottom:-40px;transform:translateX(-30%);width:250px;height:500px;background:#0f2418;border-radius:40px;padding:10px;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+.screen{background:#f6fbf6;color:#0f2418;border-radius:31px;height:100%;overflow:hidden;font-size:12.5px;display:flex;flex-direction:column}
+.sbar{display:flex;justify-content:space-between;padding:12px 20px 4px;font-weight:600;font-size:12px}
+.screen h3{font-size:22px;padding:8px 18px 2px}
+.screen .sub{padding:0 18px 10px;color:#4a6152}
+.plant{display:flex;align-items:center;gap:10px;margin:0 12px 8px;padding:10px;background:#fff;border-radius:16px;border:1px solid #e1eee4}
+.plant i{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;flex:none}
+.plant div{flex:1}
+.plant b{display:block;font-size:13px}
+.plant small{color:#4a6152}
+.due{font-size:11px;font-weight:600;padding:4px 8px;border-radius:99px;white-space:nowrap}
+.tabbar{margin-top:auto;display:flex;justify-content:space-around;padding:12px 0 16px;border-top:1px solid #e1eee4;color:#7a917f;font-size:11px}
+.tabbar span:first-child{color:var(--green);font-weight:600}
+.sec-h{display:grid;gap:12px;margin-bottom:36px;max-width:40em}
+.sec-h h2{font-size:clamp(32px,4.2vw,48px);font-weight:800}
+.sec-h p{color:var(--soft);margin:0;font-size:17px}
+.feats{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.feat{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px}
+.feat svg{width:56px;height:56px;margin-bottom:14px}
+.feat h3{font-size:22px;margin-bottom:8px}
+.feat p{margin:0;color:var(--soft)}
+.how{background:var(--deep);color:#fff}
+.how .sec-h p{color:#cfe8d6}
+.steps{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.step b{display:block;font:800 64px/1 Gabarito,sans-serif;color:var(--lime);margin-bottom:10px}
+.step h3{font-size:22px;margin-bottom:6px}
+.step p{margin:0;color:#cfe8d6}
+.prices{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));max-width:900px}
+.price{border:1px solid var(--line);border-radius:22px;padding:28px;display:flex;flex-direction:column;gap:14px}
+.price.pro{background:var(--green);color:#fff;border-color:var(--green)}
+.price h3{font-size:24px}
+.price .amt{font:800 44px/1 Gabarito,sans-serif}
+.price .amt small{font:500 16px Inter,sans-serif;opacity:.8}
+.price ul{margin:0;padding-left:20px;display:grid;gap:6px}
+.price .btn{margin-top:auto;justify-content:center}
+.price:not(.pro) .btn{background:var(--ink);color:var(--bg)}
+.faq details{border-bottom:1px solid var(--line);padding:16px 0}
+.faq summary{font-weight:600;cursor:pointer;font-size:17px}
+.faq p{color:var(--soft);margin:10px 0 0}
+.two{display:grid;gap:40px;grid-template-columns:minmax(0,1fr)}
+.get{background:var(--lime);color:#0f2418;text-align:left}
+.get .wrap{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+.get h2{font-size:clamp(34px,5vw,56px);font-weight:800;max-width:12em}
+.store{background:#0f2418;color:#fff}
+.store:hover{background:#1d3a28}
+.store small{display:block;font-size:11px;font-weight:400;opacity:.8;line-height:1}
+.store span{line-height:1.1;text-align:left}
+footer{background:var(--deep);color:#cfe8d6;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;align-items:center}
+footer .logo{color:#fff}
+.note{font-size:13px;opacity:.75}
+@media(min-width:900px){.hero .wrap{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:end}.art{min-height:560px}.two{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}}
+@media(max-width:600px){nav .links{display:none}nav .btn{margin-left:auto;min-height:40px;padding:0 16px}.phone{width:210px;height:420px;transform:translateX(-20%)}.art{min-height:400px}}
+@media(prefers-reduced-motion:no-preference){.leaf{transform-origin:200px 420px;animation:sway 6s ease-in-out infinite alternate}}
+@keyframes sway{from{transform:rotate(-1.5deg)}to{transform:rotate(1.5deg)}}
+</style>
+
+<nav><div class="wrap">
+  <a class="logo" href="#top"><svg width="26" height="26" viewBox="0 0 26 26"><path d="M13 24C5 20 3 11 6 3c8 1 15 7 14 15-1 3-3 5-7 6z" fill="#c6f26b"/><path d="M13 24C11 16 9 10 6 3" stroke="#0f5c31" stroke-width="2" fill="none"/></svg>Verdant</a>
+  <div class="links"><a href="#features">Features</a><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></div>
+  <a class="btn lime" href="#get">Get the app</a>
+</div></nav>
+
+<header class="hero band" id="top"><div class="wrap">
+  <div>
+    <h1>Never forget to water a plant again</h1>
+    <p class="lead">Verdant learns each of your plants, checks your local weather and tells you exactly when to water, feed and repot. Healthy plants, zero guesswork.</p>
+    <div class="cta"><a class="btn lime" href="#get">Download free</a><a class="btn ghost" href="#how">See how it works</a></div>
+    <div class="stats"><div><b>4,000+</b><span>plant species</span></div><div><b>4.8 ★</b><span>average rating</span></div><div><b>2 min</b><span>to set up</span></div></div>
+  </div>
+  <div class="art">
+    <svg class="scene" viewBox="0 0 400 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <circle cx="210" cy="230" r="190" fill="#24a35b"/>
+      <circle cx="320" cy="90" r="34" fill="#c6f26b" opacity=".9"/>
+      <g class="leaf">
+        <path d="M200 420 C190 330 150 260 90 220" stroke="#0f5c31" stroke-width="6" fill="none"/>
+        <path d="M200 420 C215 320 260 250 320 200" stroke="#0f5c31" stroke-width="6" fill="none"/>
+        <path d="M200 420 C200 320 195 230 180 140" stroke="#0f5c31" stroke-width="6" fill="none"/>
+        <path d="M90 220 C30 200 20 130 60 100 C110 80 150 140 140 200 Z" fill="#0f5c31"/>
+        <path d="M70 120 L100 170 M50 150 L110 185 M95 100 L115 160" stroke="#24a35b" stroke-width="7" stroke-linecap="round"/>
+        <path d="M320 200 C380 190 395 120 360 85 C320 60 270 110 275 170 Z" fill="#126b39"/>
+        <path d="M355 100 L320 160 M380 130 L315 180 M330 80 L305 150" stroke="#24a35b" stroke-width="7" stroke-linecap="round"/>
+        <path d="M180 140 C120 120 115 40 170 20 C230 5 250 90 215 140 Z" fill="#0b4a27"/>
+        <path d="M160 40 L185 110 M200 35 L192 110 M140 80 L183 125" stroke="#1c8f4e" stroke-width="7" stroke-linecap="round"/>
+      </g>
+      <path d="M120 410 H290 L270 560 H140 Z" fill="#e06a3b"/>
+      <path d="M110 395 H300 V430 H110 Z" fill="#c9552a"/>
+      <path d="M140 430 H160 L150 560 H140 Z" fill="#f08a5d" opacity=".6"/>
+    </svg>
+    <div class="phone"><div class="screen">
+      <div class="sbar"><span>9:41</span><span>●●● 82%</span></div>
+      <h3>Today</h3>
+      <div class="sub">3 plants need you · 26°C, sunny</div>
+      <div id="plants"></div>
+      <div class="tabbar"><span>Plants</span><span>Calendar</span><span>Scan</span><span>Me</span></div>
+    </div></div>
+  </div>
+</div></header>
+
+<section class="band" id="features"><div class="wrap">
+  <div class="sec-h"><h2>Everything your plants wish you knew</h2><p>Built with botanists so each reminder fits the plant, the pot and the season.</p></div>
+  <div class="feats" id="feats"></div>
+</div></section>
+
+<section class="band how" id="how"><div class="wrap">
+  <div class="sec-h"><h2>Set up in three steps</h2><p>From new app to a happy windowsill in about two minutes.</p></div>
+  <div class="steps">
+    <div class="step"><b>1</b><h3>Snap your plant</h3><p>Point your camera and Verdant names the species in a second.</p></div>
+    <div class="step"><b>2</b><h3>Tell us where it lives</h3><p>Pick the room, light and pot size. We handle the maths.</p></div>
+    <div class="step"><b>3</b><h3>Follow the nudges</h3><p>Get a gentle reminder only when a plant actually needs something.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="pricing"><div class="wrap two">
+  <div>
+    <div class="sec-h"><h2>Simple pricing</h2><p>Start free. Upgrade when your jungle grows.</p></div>
+    <div class="prices">
+      <div class="price"><h3>Seedling</h3><div class="amt">$0 <small>forever</small></div><ul><li>Up to 5 plants</li><li>Watering reminders</li><li>Plant ID scanner</li></ul><a class="btn" href="#get">Start free</a></div>
+      <div class="price pro"><h3>Gardener</h3><div class="amt">$4.99 <small>/ month</small></div><ul><li>Unlimited plants</li><li>Weather-smart schedules</li><li>Pest and disease check</li><li>Share plants with family</li></ul><a class="btn lime" href="#get">Try 14 days free</a></div>
+    </div>
+  </div>
+  <div class="faq" id="faq">
+    <div class="sec-h"><h2>Questions</h2></div>
+    <details open><summary>Does it work for outdoor plants?</summary><p>Yes. Mark a plant as outdoor and Verdant skips watering on rainy days.</p></details>
+    <details><summary>What if I go on holiday?</summary><p>Holiday mode tells you which plants to water extra before you leave, and who to ask.</p></details>
+    <details><summary>Is my data private?</summary><p>Your plants and photos stay on your account. We never sell data.</p></details>
+    <details><summary>Android and iPhone?</summary><p>Both. Your garden syncs between devices automatically.</p></details>
+  </div>
+</div></section>
+
+<section class="band get" id="get"><div class="wrap">
+  <h2>Give your plants the care they deserve</h2>
+  <div class="cta">
+    <a class="btn store" href="#get"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff"><path d="M16.5 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8s2 .8 3.3.8c1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4zM14 4.9c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg><span><small>Download on the</small>App Store</span></a>
+    <a class="btn store" href="#get"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M4 2l11 10L4 22z" fill="#c6f26b"/><path d="M15 12l3-3 3.5 2c.7.4.7 1.6 0 2L18 15z" fill="#e06a3b"/></svg><span><small>Get it on</small>Google Play</span></a>
+  </div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <a class="logo" href="#top">Verdant</a>
+  <span>hello@verdant.app · (415) 555-0102</span>
+  <span class="note">Concept design: Verdant is a fictional app made for a portfolio.</span>
+</div></footer>
+
+<script>
+{
+const plants=[
+  ["Monstera","Living room","Water today","#c6f26b","#0f2418","#24a35b"],
+  ["Snake plant","Bedroom","In 6 days","#e3efe6","#4a6152","#126b39"],
+  ["Tulsi","Balcony","Feed today","#ffd9c7","#a2401a","#1c8f4e"],
+  ["Pothos","Kitchen","Water today","#c6f26b","#0f2418","#0f5c31"]
+];
+document.getElementById('plants').innerHTML=plants.map(([n,r,d,bg,fg,c])=>`<div class="plant"><i style="background:${c}22"><svg width="22" height="22" viewBox="0 0 26 26"><path d="M13 24C5 20 3 11 6 3c8 1 15 7 14 15-1 3-3 5-7 6z" fill="${c}"/></svg></i><div><b>${n}</b><small>${r}</small></div><span class="due" style="background:${bg};color:${fg}">${d}</span></div>`).join('');
+const feats=[
+  ["Smart watering","Schedules adjust to each species, pot size and today's weather.",'<circle cx="28" cy="28" r="28" fill="#c6f26b"/><path d="M28 12c-7 10-11 15-11 21a11 11 0 0022 0c0-6-4-11-11-21z" fill="#1c8f4e"/>'],
+  ["Instant plant ID","Snap a photo to identify over 4,000 species and get care tips.",'<circle cx="28" cy="28" r="28" fill="#ffd9c7"/><rect x="14" y="18" width="28" height="22" rx="5" fill="#e06a3b"/><circle cx="28" cy="29" r="6" fill="#ffd9c7"/>'],
+  ["Health check","Spot yellow leaves or pests early with a quick photo scan.",'<circle cx="28" cy="28" r="28" fill="#d6ecdd"/><path d="M14 30h7l4-9 6 16 4-7h7" stroke="#0f5c31" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'],
+  ["Care calendar","See a week of watering, feeding and repotting at a glance.",'<circle cx="28" cy="28" r="28" fill="#c6f26b"/><rect x="15" y="17" width="26" height="24" rx="4" fill="#0f5c31"/><rect x="19" y="25" width="6" height="5" fill="#c6f26b"/><rect x="31" y="25" width="6" height="5" fill="#c6f26b"/><rect x="19" y="33" width="6" height="5" fill="#c6f26b"/>']
+];
+document.getElementById('feats').innerHTML=feats.map(([t,d,s])=>`<div class="feat"><svg viewBox="0 0 56 56">${s}</svg><h3>${t}</h3><p>${d}</p></div>`).join('');
+}
+</script>
